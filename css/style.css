@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  /* width: 100%; */
+  min-height: 500px;
+}
+.logo h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(33, 121, 209);
+}
+#hub {
+  background-color: orangered;
+  color: white;
+  padding: 3px;
+}
+#pvt {
+  font-size: 14px;
+  font-weight: bolder;
+}
+
+#tale {
+  font-size: 14px;
+  font-weight: 800;
+  margin-left: 39px;
+  color: white;
+}
+.offcanvas-body ul li a {
+  color: white;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.nav-link a:hover {
+  color: rgb(170, 22, 22);
+}
+.offcanvas-body > ul > li > a:hover {
+  /* color: #00ffe0; */
+  color: orangered;
+  transform: translateY(-2px);
+}
+.offcanvas-body a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #00ffe0, #00a2ff, #c300ff);
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.offcanvas-body a:hover::after {
+  width: 100%;
+}
+.slider {
+  width: 95%;
+  height: 700px;
+  background-image: url(../images/banner.webp);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  border: 1px solid black;
+  border-radius: 20px;
+  background-color: rgb(56, 56, 89);
+}
